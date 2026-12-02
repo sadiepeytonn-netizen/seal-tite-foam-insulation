@@ -16,7 +16,6 @@ export default function Home() {
         <div className="hero__bubbles" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <span key={i} style={{ '--i': i }} />)}</div>
         <div className="container hero__inner">
           <div className="hero__copy">
-            <p className="hero__kicker"><Icon name="pin" /> Alexandria · Central Louisiana · {business.experience} years experience</p>
             <h1>Spray foam that <span className="hero__seal">seals it tight.</span></h1>
             <p className="hero__lead">
               Stop paying to cool your attic. Seal Tite insulates homes, barndominiums, metal buildings and businesses
@@ -26,11 +25,6 @@ export default function Home() {
               <Link to="/contact" className="btn btn--gold btn--lg">Free estimate <Icon name="arrow" /></Link>
               <CallButton className="btn btn--outline-light btn--lg" label={business.phone} />
             </div>
-            <ul className="hero__ticks">
-              <li><Icon name="check" /> Free estimates</li>
-              <li><Icon name="check" /> Residential &amp; commercial</li>
-              <li><Icon name="check" /> After-hours emergencies</li>
-            </ul>
           </div>
           <div className="hero__visual"><ThermalSlider /></div>
         </div>
