@@ -10,7 +10,6 @@ import { Icon, Reveal, Breadcrumbs, Faq, CallButton } from '../components/ui.jsx
 export function PageHero({ crumbs, eyebrow, title, lead, icon, children }) {
   return (
     <section className="page-hero">
-      <div className="page-hero__glow" aria-hidden="true" />
       <div className="container">
         {crumbs && <Breadcrumbs items={crumbs} />}
         <div className="page-hero__row">
@@ -170,7 +169,7 @@ export function About() {
             ['shield', 'Done right', 'Proper prep, proper thickness and full coverage. No thin spots.'],
             ['check', 'Clean job sites', 'We protect your space while we work and clean up when we\'re done.'],
             ['bolt', 'There when you need us', 'Monday–Friday 7–5, with after-hours service for emergencies.'],
-          ].map(([i, t, d]) => <Reveal key={t} className="value"><Icon name={i} /><h3>{t}</h3><p>{d}</p></Reveal>)}
+          ].map(([, t, d]) => <Reveal key={t} className="value"><h3>{t}</h3><p>{d}</p></Reveal>)}
         </div>
       </section>
       <CtaBand />

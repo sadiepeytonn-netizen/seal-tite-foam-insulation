@@ -32,8 +32,7 @@ export function TrustRow() {
     <div className="trust">
       {items.map(([icon, t, s]) => (
         <div key={t} className="trust__item">
-          <Icon name={icon} />
-          <span><strong>{t}</strong><small>{s}</small></span>
+          <strong>{t}</strong><small>{s}</small>
         </div>
       ))}
     </div>
@@ -53,7 +52,6 @@ export function Benefits() {
     <div className="benefits">
       {items.map(([i, t, d], n) => (
         <Reveal key={t} className="benefit" delay={(n % 3) * 70}>
-          <span className="benefit__icon"><Icon name={i} /></span>
           <h3>{t}</h3>
           <p>{d}</p>
         </Reveal>
@@ -65,7 +63,6 @@ export function Benefits() {
 export function CtaBand({ title = 'Ready to seal it tight?', text = 'Get a free estimate with a clear recommendation and a price in writing.' }) {
   return (
     <section className="cta-band">
-      <div className="cta-band__foam" aria-hidden="true">{Array.from({ length: 14 }, (_, i) => <span key={i} style={{ '--i': i }} />)}</div>
       <div className="container cta-band__inner">
         <div>
           <h2>{title}</h2>

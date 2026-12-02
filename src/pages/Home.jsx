@@ -13,7 +13,6 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <div className="hero__bubbles" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <span key={i} style={{ '--i': i }} />)}</div>
         <div className="container hero__inner">
           <div className="hero__copy">
             <h1>Spray foam that <span className="hero__seal">seals it tight.</span></h1>
